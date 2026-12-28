@@ -1,1 +1,0 @@
-ProcessPaintAttack(0, 1, 5, 2, 0.1, 1, 19, 0.01, -0.33, sPaint, sPaint);

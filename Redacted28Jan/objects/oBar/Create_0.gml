@@ -1,1 +1,0 @@
-gamePausedImageSpeed = 0;

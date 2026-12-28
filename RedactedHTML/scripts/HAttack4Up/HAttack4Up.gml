@@ -1,5 +1,0 @@
-function HAttack4Up(){
-	
-	
-
-}

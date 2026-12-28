@@ -1,1 +1,0 @@
-if(!cooldown)instance_destroy()

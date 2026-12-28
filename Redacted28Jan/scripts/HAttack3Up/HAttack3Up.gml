@@ -1,3 +1,0 @@
-function HAttack3Up(){
-
-}
